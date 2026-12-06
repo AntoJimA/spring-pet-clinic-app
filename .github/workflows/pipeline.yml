@@ -1,0 +1,20 @@
+name: PetClinic DevSecOps
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  devsecops:
+    uses: AntoJimA/devsecops-template/.github/workflows/devsecops.yml@main
+    with:
+      java-version: "17"
+      app-name: spring-petclinic
