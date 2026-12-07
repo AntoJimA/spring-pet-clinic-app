@@ -13,7 +13,6 @@ permissions:
   contents: read
   packages: write
 
-
 jobs:
   devsecops:
     uses: AntoJimA/devsecops-template/.github/workflows/devsecops.yml@main
